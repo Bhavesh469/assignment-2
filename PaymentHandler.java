@@ -1,0 +1,1 @@
+public interface PaymentHandler { void handlePayment(); }
